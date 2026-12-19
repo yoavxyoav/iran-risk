@@ -1,0 +1,2956 @@
+{
+  "$schema": "./iran-risk-data.schema.json",
+  "schemaVersion": 1,
+  "language": "he",
+  "timezone": "Asia/Jerusalem",
+  "scenarios": {
+    "broadCampaign": "חידוש מערכה רחבה",
+    "directIsraelIran": "עימות ישיר ישראל–איראן",
+    "limitedUsStrike": "תקיפה אמריקאית מוגבלת"
+  },
+  "methodology": {
+    "forecasts": "Daily estimates describe the first start of each listed scenario within its local date. Weekly totals are retained as reported or recovered, including rounding. Midpoints recovered from comparisons do not reveal an original range.",
+    "market": "Prices are cents per share for cumulative market contracts. observedAt is the precise timestamp when available. observedLocalTime is the local clock time for archived quotes and may be approximate. Compute changes only for the same contract ID or canonical URL, outcome, and comparable sample method. A market observation can exist on a date with no forecast.",
+    "provenance": {
+      "published_report": "Available published report",
+      "retrieved_excerpt": "Dated historical report excerpt",
+      "later_comparison": "Earlier estimate listed in the following day's comparison",
+      "reconstructed_midpoint": "Midpoint calculated from a later report's changes",
+      "reconstructed_from_later_chart": "Historical market price recovered from a known price and changes in a later report",
+      "embedded_snapshot": "Snapshot embedded in a prior saved market chart",
+      "unavailable": "No value recovered",
+      "market_snapshot": "Price or quotes observed directly on the market.",
+      "market_price_history": "Price recovered from market history, with the original sampling method and timestamp when known."
+    }
+  },
+  "reports": {
+    "2026-11-22": {
+      "publishedAt": "2026-11-22T10:00:10+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "qualityNotes": [
+        "The reported weekly lower bound for a limited US strike is 25%. The available daily lower bounds sum to 24%. Both are retained."
+      ],
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 13,
+          "maxPct": 20
+        },
+        "directIsraelIran": {
+          "minPct": 7,
+          "maxPct": 14
+        },
+        "limitedUsStrike": {
+          "minPct": 25,
+          "maxPct": 45
+        }
+      },
+      "summary": {
+        "he": "בחריין דיווחה על פגיעה במתקן תעשייה. משמרות המהפכה טענו שכיוונו לבסיסים אמריקאיים, ודווח על תקיפות מכליות בהורמוז.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-22",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 8
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-23",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 8
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-24",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 7
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-25",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-26",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-27",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 5
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-23": {
+      "publishedAt": "2026-11-23T10:02:33+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 10,
+          "maxPct": 16
+        },
+        "directIsraelIran": {
+          "minPct": 6,
+          "maxPct": 12
+        },
+        "limitedUsStrike": {
+          "minPct": 19,
+          "maxPct": 31
+        }
+      },
+      "summary": {
+        "he": "UKMTO תיעד תקיפות על כלי שיט. עראקצ׳י אמר שמתווכים מעבירים הצעות בין איראן לארה״ב.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-23",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-24",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-25",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-26",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-27",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 3
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-24": {
+      "publishedAt": "2026-11-24T10:00:04+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 7,
+          "maxPct": 12
+        },
+        "directIsraelIran": {
+          "minPct": 4.5,
+          "maxPct": 9.5
+        },
+        "limitedUsStrike": {
+          "minPct": 11,
+          "maxPct": 21
+        }
+      },
+      "summary": {
+        "he": "ראש ממשלת קטר נפגש עם רוביו ועם ואנס להמשך התיווך. משמרות המהפכה טענו לפגיעת מוקשים במכליות.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-24",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-25",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-26",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-27",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-25": {
+      "publishedAt": "2026-11-25T10:03:46+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 5.5,
+          "maxPct": 9.5
+        },
+        "directIsraelIran": {
+          "minPct": 3.5,
+          "maxPct": 7.5
+        },
+        "limitedUsStrike": {
+          "minPct": 10,
+          "maxPct": 18
+        }
+      },
+      "summary": {
+        "he": "הדיווחים מהורמוז העלו מעט את ההערכה לתקיפה אמריקאית מוגבלת. לא אומתה לחימה ישירה בין ישראל לאיראן.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-25",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-26",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-27",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-26": {
+      "publishedAt": "2026-11-26T10:06:37+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 4,
+          "maxPct": 7
+        },
+        "directIsraelIran": {
+          "minPct": 2.5,
+          "maxPct": 5.5
+        },
+        "limitedUsStrike": {
+          "minPct": 7,
+          "maxPct": 13
+        }
+      },
+      "summary": {
+        "he": "דיווחים על פגיעות במכליות וכינוס הקבינט בישראל העלו את המתח. לא אומתה לחימה ישירה.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-26",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-27",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-27": {
+      "publishedAt": "2026-11-27T10:05:02+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 2.5,
+          "maxPct": 4.5
+        },
+        "directIsraelIran": {
+          "minPct": 1.5,
+          "maxPct": 3.5
+        },
+        "limitedUsStrike": {
+          "minPct": 4.5,
+          "maxPct": 8.5
+        }
+      },
+      "summary": {
+        "he": "התקיפה שדווחה בכווית והחיכוך בהורמוז הותירו את הסיכון לפעולה אמריקאית גבוה יחסית.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-27",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 2.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 4.5
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-28": {
+      "publishedAt": "2026-11-28T10:06:19+02:00",
+      "weekEndsOn": "2026-11-28",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 0.5,
+          "maxPct": 1.5
+        },
+        "directIsraelIran": {
+          "minPct": 0.5,
+          "maxPct": 2
+        },
+        "limitedUsStrike": {
+          "minPct": 1.5,
+          "maxPct": 3.5
+        }
+      },
+      "summary": {
+        "he": "העימות הימי העלה את הערכת הסיכון לתגובה אמריקאית. ערוץ התיווך נותר פתוח.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-28",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-29": {
+      "publishedAt": "2026-11-29T10:04:32+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 11,
+          "maxPct": 11
+        },
+        "directIsraelIran": {
+          "minPct": 17,
+          "maxPct": 17
+        },
+        "limitedUsStrike": {
+          "minPct": 31,
+          "maxPct": 31
+        }
+      },
+      "summary": {
+        "he": "איראן ייחסה לארה״ב פגיעה בסירת דיג ליד סיריק. הדוח ציין הודעת CENTCOM על השבתת כלי שיט במפרץ עומאן.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-29",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 3
+            }
+          }
+        },
+        {
+          "targetDate": "2026-11-30",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-01",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-02",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-03",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-04",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        }
+      ]
+    },
+    "2026-11-30": {
+      "publishedAt": "2026-11-30T09:57:45+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 10,
+          "maxPct": 10
+        },
+        "directIsraelIran": {
+          "minPct": 14.5,
+          "maxPct": 14.5
+        },
+        "limitedUsStrike": {
+          "minPct": 30,
+          "maxPct": 30
+        }
+      },
+      "summary": {
+        "he": "CENTCOM דיווח על השמדת כלי שיט איראני בלתי מאויש שניסה להניח מוקשים. עראקצ׳י אמר שאין התקדמות בשיחות.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": [
+          "https://www.dvidshub.net/news/printable/580363"
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-11-30",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-01",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 6,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-02",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 2.5,
+              "maxPct": 2.5
+            },
+            "limitedUsStrike": {
+              "minPct": 6,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-03",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-04",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 3,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-01": {
+      "publishedAt": "2026-12-01T10:06:39+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 6,
+          "maxPct": 6
+        },
+        "directIsraelIran": {
+          "minPct": 8.5,
+          "maxPct": 8.5
+        },
+        "limitedUsStrike": {
+          "minPct": 28,
+          "maxPct": 28
+        }
+      },
+      "summary": {
+        "he": "טראמפ הסתייג מתקיפה מיידית. AP דיווחה שנתניהו נסוג מתוכנית לתקוף לאחר הסתייגות אמריקאית.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": [
+          "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7"
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-01",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "limitedUsStrike": {
+              "minPct": 6,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-02",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "directIsraelIran": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 7,
+              "maxPct": 7
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-03",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "directIsraelIran": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 6,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-04",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "directIsraelIran": {
+              "minPct": 2.5,
+              "maxPct": 2.5
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-02": {
+      "publishedAt": "2026-12-02T09:59:52+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 4.5,
+          "maxPct": 4.5
+        },
+        "directIsraelIran": {
+          "minPct": 7,
+          "maxPct": 7
+        },
+        "limitedUsStrike": {
+          "minPct": 18,
+          "maxPct": 18
+        }
+      },
+      "summary": {
+        "he": "עמדת טראמפ להמתין להקמת ממשלה בישראל והיעדר אימות לחידוש הלחימה הורידו את ההערכה.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-02",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-03",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "directIsraelIran": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-04",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2.5,
+              "maxPct": 2.5
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-03": {
+      "publishedAt": "2026-12-03T10:01:23+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 3,
+          "maxPct": 3
+        },
+        "directIsraelIran": {
+          "minPct": 5.5,
+          "maxPct": 5.5
+        },
+        "limitedUsStrike": {
+          "minPct": 15,
+          "maxPct": 15
+        }
+      },
+      "summary": {
+        "he": "רוביו אמר שאין צורך מיידי בפעולה. הדוח ציין שהחיכוך בהורמוז נמשך.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-03",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-04",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 6,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2.5,
+              "maxPct": 2.5
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-04": {
+      "publishedAt": "2026-12-04T09:58:07+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 2,
+          "maxPct": 2
+        },
+        "directIsraelIran": {
+          "minPct": 3.5,
+          "maxPct": 3.5
+        },
+        "limitedUsStrike": {
+          "minPct": 9,
+          "maxPct": 9
+        }
+      },
+      "summary": {
+        "he": "המצור והחיכוך בהורמוז השאירו את סיכון הפעולה האמריקאית גבוה יחסית.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-04",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 1
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2.5,
+              "maxPct": 2.5
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 5
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-05": {
+      "publishedAt": "2026-12-05T10:06:28+02:00",
+      "weekEndsOn": "2026-12-05",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 0.5,
+          "maxPct": 1.5
+        },
+        "directIsraelIran": {
+          "minPct": 1,
+          "maxPct": 2
+        },
+        "limitedUsStrike": {
+          "minPct": 8,
+          "maxPct": 16
+        }
+      },
+      "summary": {
+        "he": "דיווח על התרסקות מטוס קרב אמריקאי ליד הורמוז העלה את הערכת הסיכון לתגובה אמריקאית מוגבלת.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-05",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.5,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 2
+            },
+            "limitedUsStrike": {
+              "minPct": 8,
+              "maxPct": 16
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-06": {
+      "publishedAt": "2026-12-06T10:04:31+02:00",
+      "weekEndsOn": "2026-12-12",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 2,
+          "maxPct": 6
+        },
+        "directIsraelIran": {
+          "minPct": 5,
+          "maxPct": 12
+        },
+        "limitedUsStrike": {
+          "minPct": 26,
+          "maxPct": 52
+        }
+      },
+      "summary": {
+        "he": "דווח על התרסקות F‑16 אמריקאי ליד עומאן. UKMTO דיווח על כמה תקריות נגד מכליות מדרום להורמוז.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-06",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.3
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 10
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-07",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.9
+            },
+            "directIsraelIran": {
+              "minPct": 0.8,
+              "maxPct": 1.8
+            },
+            "limitedUsStrike": {
+              "minPct": 5,
+              "maxPct": 9
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-08",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.9
+            },
+            "directIsraelIran": {
+              "minPct": 0.8,
+              "maxPct": 1.8
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 8
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-09",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.9
+            },
+            "directIsraelIran": {
+              "minPct": 0.7,
+              "maxPct": 1.7
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 7
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-10",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.9
+            },
+            "directIsraelIran": {
+              "minPct": 0.7,
+              "maxPct": 1.7
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-11",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.9
+            },
+            "directIsraelIran": {
+              "minPct": 0.7,
+              "maxPct": 1.7
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-12",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.9
+            },
+            "directIsraelIran": {
+              "minPct": 0.7,
+              "maxPct": 1.7
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-12": {
+      "publishedAt": "2026-12-12T09:58:15+02:00",
+      "weekEndsOn": "2026-12-12",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 0.2,
+          "maxPct": 0.7
+        },
+        "directIsraelIran": {
+          "minPct": 0.5,
+          "maxPct": 1.3
+        },
+        "limitedUsStrike": {
+          "minPct": 2,
+          "maxPct": 5
+        }
+      },
+      "summary": {
+        "he": "הדוח ציין את הזמנת איזנקוט לפגישה עם טראמפ ומהלך בבית הנבחרים להפסקת הלחימה האמריקאית מול איראן.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-12",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.7
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.3
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 5
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-13": {
+      "publishedAt": "2026-12-13T09:59:58+02:00",
+      "weekEndsOn": "2026-12-19",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 1.3,
+          "maxPct": 4
+        },
+        "directIsraelIran": {
+          "minPct": 2.6,
+          "maxPct": 7.2
+        },
+        "limitedUsStrike": {
+          "minPct": 10,
+          "maxPct": 23.5
+        }
+      },
+      "summary": {
+        "he": "UKMTO דיווח על פגיעת קליע במכלית ביציאה מהורמוז. לפי Financial Times, האיום על הספנות התרחב מעבר למצר.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-13",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.1,
+              "maxPct": 0.4
+            },
+            "directIsraelIran": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "limitedUsStrike": {
+              "minPct": 1,
+              "maxPct": 2.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-14",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-15",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-16",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-17",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-18",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-19",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 3.5
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-14": {
+      "publishedAt": "2026-12-14T10:00:48+02:00",
+      "weekEndsOn": "2026-12-19",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 1.3,
+          "maxPct": 4.1
+        },
+        "directIsraelIran": {
+          "minPct": 2.2,
+          "maxPct": 6.5
+        },
+        "limitedUsStrike": {
+          "minPct": 15,
+          "maxPct": 31.5
+        }
+      },
+      "summary": {
+        "he": "הדיווח על מתקפת כטב״מים בכווית העלה בעיקר את הערכת הסיכון לפעולה אמריקאית מוגבלת.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-14",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.1,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 0.2,
+              "maxPct": 0.7
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-15",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.8
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-16",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.8
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.2
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-17",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.7
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.2
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-18",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.7
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-19",
+          "provenance": "retrieved_excerpt",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4.5
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-15": {
+      "publishedAt": "2026-12-15T09:58:17+02:00",
+      "weekEndsOn": "2026-12-19",
+      "coverage": "partial",
+      "cumulativeThroughEndOfWeek": null,
+      "summary": {
+        "he": "לא אומתה לחימה ישירה. הדוח הזכיר תקיפה נגד חיזבאללה וחיכוך ימי מתמשך.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-15",
+          "provenance": "unavailable",
+          "estimates": {
+            "broadCampaign": null,
+            "directIsraelIran": null,
+            "limitedUsStrike": null
+          }
+        },
+        {
+          "targetDate": "2026-12-16",
+          "provenance": "unavailable",
+          "estimates": {
+            "broadCampaign": null,
+            "directIsraelIran": null,
+            "limitedUsStrike": null
+          }
+        },
+        {
+          "targetDate": "2026-12-17",
+          "provenance": "reconstructed_midpoint",
+          "recoveredFromReportDate": "2026-12-17",
+          "estimates": {
+            "broadCampaign": {
+              "midpointPct": 0.45
+            },
+            "directIsraelIran": {
+              "midpointPct": 0.8
+            },
+            "limitedUsStrike": {
+              "midpointPct": 3.75
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-18",
+          "provenance": "reconstructed_midpoint",
+          "recoveredFromReportDate": "2026-12-17",
+          "estimates": {
+            "broadCampaign": {
+              "midpointPct": 0.45
+            },
+            "directIsraelIran": {
+              "midpointPct": 0.75
+            },
+            "limitedUsStrike": {
+              "midpointPct": 3.75
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-19",
+          "provenance": "reconstructed_midpoint",
+          "recoveredFromReportDate": "2026-12-17",
+          "estimates": {
+            "broadCampaign": {
+              "midpointPct": 0.4
+            },
+            "directIsraelIran": {
+              "midpointPct": 0.75
+            },
+            "limitedUsStrike": {
+              "midpointPct": 3.25
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-16": {
+      "publishedAt": "2026-12-16T10:03:37+02:00",
+      "weekEndsOn": "2026-12-19",
+      "coverage": "partial",
+      "cumulativeThroughEndOfWeek": null,
+      "summary": {
+        "he": "תמחור התקיפה האמריקאית עד שישי ירד, למרות המשך החיכוך בהורמוז. הדיווח על נזק למתקן גז התייחס לתקיפה במרץ.",
+        "provenance": "retrieved_excerpt",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-16",
+          "provenance": "unavailable",
+          "estimates": {
+            "broadCampaign": null,
+            "directIsraelIran": null,
+            "limitedUsStrike": null
+          }
+        },
+        {
+          "targetDate": "2026-12-17",
+          "provenance": "later_comparison",
+          "recoveredFromReportDate": "2026-12-17",
+          "estimates": {
+            "broadCampaign": {
+              "midpointPct": 0.45
+            },
+            "directIsraelIran": {
+              "midpointPct": 0.8
+            },
+            "limitedUsStrike": {
+              "midpointPct": 3.25
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-18",
+          "provenance": "later_comparison",
+          "recoveredFromReportDate": "2026-12-17",
+          "estimates": {
+            "broadCampaign": {
+              "midpointPct": 0.45
+            },
+            "directIsraelIran": {
+              "midpointPct": 0.75
+            },
+            "limitedUsStrike": {
+              "midpointPct": 3.25
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-19",
+          "provenance": "later_comparison",
+          "recoveredFromReportDate": "2026-12-17",
+          "estimates": {
+            "broadCampaign": {
+              "midpointPct": 0.4
+            },
+            "directIsraelIran": {
+              "midpointPct": 0.75
+            },
+            "limitedUsStrike": {
+              "midpointPct": 3
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-17": {
+      "publishedAt": "2026-12-17T10:00:53+02:00",
+      "weekEndsOn": "2026-12-19",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 1.05,
+          "maxPct": 1.05
+        },
+        "directIsraelIran": {
+          "minPct": 1.9,
+          "maxPct": 1.9
+        },
+        "limitedUsStrike": {
+          "minPct": 7.75,
+          "maxPct": 7.75
+        }
+      },
+      "summary": {
+        "he": "לא אומתה לחימה ישירה חדשה. דווח על פגיעות במכליות ליד בצרה ובהורמוז. נשיא איראן הביע פתיחות לשיחות.",
+        "provenance": "published_report",
+        "sourceUrls": []
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-17",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.25,
+              "maxPct": 0.25
+            },
+            "directIsraelIran": {
+              "minPct": 0.45,
+              "maxPct": 0.45
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 2
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-18",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.4,
+              "maxPct": 0.4
+            },
+            "directIsraelIran": {
+              "minPct": 0.7,
+              "maxPct": 0.7
+            },
+            "limitedUsStrike": {
+              "minPct": 2.75,
+              "maxPct": 2.75
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-19",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.4,
+              "maxPct": 0.4
+            },
+            "directIsraelIran": {
+              "minPct": 0.75,
+              "maxPct": 0.75
+            },
+            "limitedUsStrike": {
+              "minPct": 3,
+              "maxPct": 3
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-18": {
+      "publishedAt": "2026-12-18T10:02:32+02:00",
+      "weekEndsOn": "2026-12-19",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 0.55,
+          "maxPct": 0.55
+        },
+        "directIsraelIran": {
+          "minPct": 1.05,
+          "maxPct": 1.05
+        },
+        "limitedUsStrike": {
+          "minPct": 4.25,
+          "maxPct": 4.25
+        }
+      },
+      "summary": {
+        "he": "לא אומתה לחימה ישירה חדשה. לשכת איזנקוט הודיעה על פגישה עם טראמפ ב־22 בדצמבר. רויטרס דיווחה על פגיעות במכליות, ובריטניה הודיעה על שיחות בברלין.",
+        "provenance": "published_report",
+        "sourceUrls": [
+          "https://www.reuters.com/world/us/israeli-pm-eisenkot-meet-trump-december-22-his-office-says-2026-12-17/",
+          "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+          "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+          "https://www.iranintl.com/fa/202612175543"
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-18",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.2
+            },
+            "directIsraelIran": {
+              "minPct": 0.4,
+              "maxPct": 0.4
+            },
+            "limitedUsStrike": {
+              "minPct": 1.5,
+              "maxPct": 1.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-19",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.35,
+              "maxPct": 0.35
+            },
+            "directIsraelIran": {
+              "minPct": 0.65,
+              "maxPct": 0.65
+            },
+            "limitedUsStrike": {
+              "minPct": 2.75,
+              "maxPct": 2.75
+            }
+          }
+        }
+      ]
+    }
+  },
+  "marketObservations": {
+    "2026-11-17": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-18",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": null,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2,
+        "method": null,
+        "provenance": "embedded_snapshot",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-20",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": null,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 3,
+        "method": null,
+        "provenance": "embedded_snapshot",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-22",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": null,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 8,
+        "method": null,
+        "provenance": "embedded_snapshot",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": null,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 15,
+        "method": null,
+        "provenance": "embedded_snapshot",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-15",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": null,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 28,
+        "method": null,
+        "provenance": "embedded_snapshot",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-31",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": null,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 33,
+        "method": null,
+        "provenance": "embedded_snapshot",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-23": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 8.5,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-15",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 22.5,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-25": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": "2026-11-30T22:29:00+02:00",
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 7.5,
+        "method": "approx_midpoint",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-26": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 6.5,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-27": [
+      {
+        "observedLocalTime": "10:05",
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": "2026-11-30T22:29:00+02:00",
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 5.5,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-28": [
+      {
+        "observedLocalTime": "10:06",
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": "2026-11-30T22:29:00+02:00",
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 3.3,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-29": [
+      {
+        "observedLocalTime": "10:01",
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": "2026-11-30T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.2,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-11-30": [
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-11-30",
+        "eventWindowEndsAt": "2026-11-30T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.65,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-01": [
+      {
+        "observedLocalTime": "10:05",
+        "targetDate": "2026-12-01",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.9,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "10:05",
+        "targetDate": "2026-12-02",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.9,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "10:05",
+        "targetDate": "2026-12-03",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 5,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "10:05",
+        "targetDate": "2026-12-04",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 5,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-02": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-02",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.1,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-03",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.6,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-03",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 4.3,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-04",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.7,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-05",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 3.5,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-03": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-03",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.3,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-03",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 12.4,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-04",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.2,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-05",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 3,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-04": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-04",
+        "eventWindowEndsAt": "2026-12-04T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-05",
+        "eventWindowEndsAt": "2026-12-05T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.1,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-05": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-05",
+        "eventWindowEndsAt": "2026-12-05T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.6,
+        "method": "midpoint",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-06": [
+      {
+        "observedLocalTime": "10:03",
+        "targetDate": "2026-12-06",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.1,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "10:03",
+        "targetDate": "2026-12-07",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 23.5,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "10:03",
+        "targetDate": "2026-12-11",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 5.5,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-12": [
+      {
+        "observedLocalTime": null,
+        "targetDate": "2026-12-13",
+        "eventWindowEndsAt": "2026-12-13T22:29:00+02:00",
+        "withinReportWeek": false,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.1,
+        "method": "ask",
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-13": [
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-12-13",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.6,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-12-13",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 3.85,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-12-15",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.05,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-12-15",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 15,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.75,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      },
+      {
+        "observedLocalTime": "09:56",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": null,
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 22,
+        "method": null,
+        "provenance": "retrieved_excerpt",
+        "contractUrl": null
+      }
+    ],
+    "2026-12-14": [
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-17",
+        "eventWindowEndsAt": "2026-12-17T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.6,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-17",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.75,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-18",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 27,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-18-20261130",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-19",
+        "eventWindowEndsAt": "2026-12-19T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.65,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-19",
+        "recoveredFromReportDate": "2026-12-17"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-17",
+        "eventWindowEndsAt": "2026-12-17T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.35,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-17",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.6,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-18",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 23.5,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-18-20261130",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-19",
+        "eventWindowEndsAt": "2026-12-19T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.75,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-19",
+        "recoveredFromReportDate": "2026-12-17"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-17",
+        "eventWindowEndsAt": "2026-12-17T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.4,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-17",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.25,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-18",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 14.5,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-18-20261130",
+        "recoveredFromReportDate": "2026-12-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-19",
+        "eventWindowEndsAt": "2026-12-19T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.45,
+        "method": "approx_midpoint",
+        "provenance": "reconstructed_from_later_chart",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-19",
+        "recoveredFromReportDate": "2026-12-17"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-17",
+        "eventWindowEndsAt": "2026-12-17T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.6,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-17"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.95,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-18"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 8.5,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-18-20261130"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-19",
+        "eventWindowEndsAt": "2026-12-19T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 1.9,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-19"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.35,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-18"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-18",
+        "eventWindowEndsAt": "2026-12-18T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 4.5,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-18-20261130"
+      },
+      {
+        "observedLocalTime": "10:00",
+        "targetDate": "2026-12-19",
+        "eventWindowEndsAt": "2026-12-19T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.95,
+        "method": "approx_midpoint",
+        "provenance": "published_report",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-19"
+      }
+    ]
+  },
+  "noPublishedUpdateDates": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+  ]
+}

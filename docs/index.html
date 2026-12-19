@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="הערכת סיכון יומית להסלמה מול איראן, תמחור שוק וארכיון דוחות.">
+  <title>הערכת הסלמה מול איראן</title>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="shell masthead-inner">
+    <a href="./">הערכת הסלמה מול איראן</a>
+    <a href="iran-risk-data.json" dir="ltr">JSON</a>
+  </div></header>
+  <main class="shell">
+    <div class="page-heading">
+      <div><p id="stamp" class="meta"></p><h1>תחזית הסלמה מול איראן</h1></div>
+      <label>דוח לפי תאריך<select id="archive" disabled></select></label>
+    </div>
+    <p id="status" role="status">טוען את הדוחות…</p>
+    <div id="report" hidden>
+      <section class="panel forecast" aria-labelledby="headline">
+        <p class="meta" id="week"></p>
+        <h2 id="headline"></h2>
+        <p class="meta" id="confidence"></p>
+        <div id="forecast-legend" class="legend"></div>
+        <div id="forecast"></div>
+      </section>
+      <section class="panel why" aria-labelledby="notes-title">
+        <h2 id="notes-title">מה משפיע על ההערכה</h2>
+        <div id="notes"></div>
+      </section>
+      <section class="panel" aria-labelledby="change-title">
+        <h2 id="change-title">שינוי מהבדיקה הקודמת</h2>
+        <p class="meta" id="change-caption"></p>
+        <div id="changes"></div>
+        <div id="timeline"></div>
+      </section>
+      <section class="panel" aria-labelledby="market-title">
+        <h2 id="market-title">שינוי בחוזי פולימרקט</h2>
+        <p class="meta">תמחור שוק לחוזים מצטברים</p>
+        <div id="market"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="shell">שעון ישראל · דוחות ונתוני שוק בארכיון</footer>
+</body>
+</html>
