@@ -167,7 +167,23 @@ function timeline(canvas, onSelect) {
     }
 
     for (const {color, dots} of series) {
-      for (const run of segments(dots, join)) {
+      const runs = segments(dots, join);
+      if (join && runs.length > 1) {
+        ctx.beginPath();
+        for (let i = 1; i < runs.length; i++) {
+          const before = runs[i - 1].at(-1);
+          const after = runs[i][0];
+          if (before.dot.week !== after.dot.week || after.index === before.index + 1) continue;
+          ctx.moveTo(x(before.index), y(before.dot.value));
+          ctx.lineTo(x(after.index), y(after.dot.value));
+        }
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 1.9;
+        ctx.setLineDash([5, 4]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      for (const run of runs) {
         if (run.length > 1) {
           if (run.some(({dot}) => dot.max > dot.min)) {
             ctx.fillStyle = color;
