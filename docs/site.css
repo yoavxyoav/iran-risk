@@ -18,7 +18,14 @@ a:focus-visible, select:focus-visible { outline: 2px solid #087562; outline-offs
 .masthead { background: #102b38; }
 .masthead-inner { display: flex; align-items: center; justify-content: space-between; min-height: 3.5rem; gap: 1rem; }
 .masthead a { color: #f0f8fa; text-decoration: none; font-weight: 700; }
-.masthead a:last-child { color: #a8dae2; font-size: .86rem; }
+.site-nav { display: flex; gap: clamp(.65rem, 2.4vw, 1.3rem); font-size: .86rem; }
+.site-nav a { color: #d0e3e8; }
+.site-nav a[aria-current="page"] { color: white; text-decoration: underline; }
+@media (max-width: 420px) {
+  .masthead-inner { gap: .45rem; }
+  .masthead-inner > a { font-size: .85rem; }
+  .site-nav { gap: .55rem; font-size: .8rem; }
+}
 .page-heading { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; padding-block: 2.1rem 1.3rem; }
 h1, h2, h3, p { margin-block: 0; }
 h1 { font-size: clamp(1.8rem, 4.7vw, 3rem); line-height: 1.14; }

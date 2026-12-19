@@ -1,0 +1,21 @@
+#trends { display: grid; gap: 1rem; }
+.trend-panel { border-block-start: 3px solid #14778a; }
+#market-panel { border-block-start-color: #764986; }
+.trend-heading { display: flex; justify-content: space-between; gap: .8rem 1.5rem; align-items: start; }
+.trend-heading .meta { margin-block-start: .3rem; }
+.trend-heading label { max-width: 100%; min-width: 0; }
+.trend-heading select { width: 100%; text-overflow: ellipsis; }
+.trend-chart { width: 100%; height: clamp(15rem, 46vw, 22rem); position: relative; margin-block: .25rem .75rem; }
+.trend-chart canvas { width: 100%; height: 100%; display: block; cursor: crosshair; }
+.trend-reading { display: flex; align-items: start; gap: .65rem 1.5rem; border-block-start: 1px solid var(--border); padding-block-start: .9rem; }
+.trend-reading select { min-width: 8.5rem; }
+.trend-values { display: flex; align-items: start; flex: 1; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .84rem; }
+.trend-values p { margin: 0; }
+.trend-values strong { display: block; color: var(--series, #132735); font-variant-numeric: tabular-nums; }
+.trend-values a { display: inline-block; margin-block-start: .18rem; }
+.trend-caption { color: var(--muted); font-size: .81rem; margin-block-start: .9rem; }
+#market-note { margin-block-start: .7rem; }
+@media (max-width: 590px) {
+  .trend-heading, .trend-reading { flex-direction: column; }
+  .trend-reading { gap: .55rem; }
+}
