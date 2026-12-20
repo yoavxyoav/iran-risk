@@ -74,9 +74,10 @@ function legend(names) {
 
 function chart(groups, {centered = false, units = 'הסתברות (%)'} = {}) {
   const container = el('div', undefined, 'plot');
-  const values = groups.flatMap((group) => group.rows.flatMap((row) =>
-    [row.value, row.upper].filter(Number.isFinite).map(Math.abs)));
-  const limit = Math.max(.1, ...values);
+  const limit = centered ? Math.max(.1, ...groups.flatMap((group) => group.rows.flatMap((row) =>
+    [row.value, row.upper].filter(Number.isFinite).map(Math.abs)))) : 100;
+  const origin = centered ? 50 : 0;
+  const magnitude = (centered ? 50 : 100) / limit;
   for (const group of groups) {
     const section = el('div', undefined, 'group');
     section.append(el('h3', group.label));
@@ -85,8 +86,6 @@ function chart(groups, {centered = false, units = 'הסתברות (%)'} = {}) {
       const track = el('div', undefined, 'track' + (centered ? ' signed' : ''));
       track.setAttribute('aria-hidden', 'true');
       if (Number.isFinite(row.value)) {
-        const origin = centered ? 50 : 0;
-        const magnitude = (centered ? 50 : 100) / limit;
         const addBar = (start, width, kind = '') => {
           const bar = el('div', undefined, 'bar' + kind);
           bar.style.setProperty('--start', start + '%');
@@ -103,7 +102,7 @@ function chart(groups, {centered = false, units = 'הסתברות (%)'} = {}) {
     }
     container.append(section);
   }
-  container.append(el('p', centered ? units + ' · קו אמצע 0' : units, 'chart-caption'));
+  container.append(el('p', centered ? units + ' · קו אמצע 0' : units + ' · קנה מידה 0%–100%', 'chart-caption'));
   return container;
 }
 
