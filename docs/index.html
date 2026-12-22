@@ -6,45 +6,90 @@
   <meta name="description" content="הערכת סיכון יומית להסלמה מול איראן, תמחור שוק וארכיון דוחות.">
   <title>הערכת הסלמה מול איראן</title>
   <link rel="stylesheet" href="site.css">
-  <script type="module" src="site.js"></script>
+  <link rel="stylesheet" href="trends.css?v=dashboard">
+  <script type="module" src="site.js?v=dashboard"></script>
 </head>
 <body>
   <header class="masthead"><div class="shell masthead-inner">
     <a href="./">הערכת הסלמה מול איראן</a>
-    <nav class="site-nav" aria-label="ניווט באתר">
-      <a href="./" aria-current="page">תחזית</a>
-      <a href="trends.html">טרנדים</a>
+    <nav class="site-nav" aria-label="ניווט בעמוד">
+      <a href="#trends">טרנדים</a>
+      <a href="#daily-report">דוח יומי</a>
+      <a href="#market-panel">פולימרקט</a>
       <a href="iran-risk-data.json" dir="ltr">JSON</a>
     </nav>
   </div></header>
   <main class="shell">
     <div class="page-heading">
-      <div><p id="stamp" class="meta"></p><h1>תחזית הסלמה מול איראן</h1></div>
-      <label>דוח לפי תאריך<select id="archive" disabled></select></label>
+      <div><h1>הערכת הסלמה מול איראן</h1><p id="archive-range" class="meta"></p></div>
     </div>
-    <p id="status" role="status">טוען את הדוחות…</p>
-    <div id="report" hidden>
-      <section class="panel forecast" aria-labelledby="headline">
-        <p class="meta" id="week"></p>
-        <h2 id="headline"></h2>
-        <p class="meta" id="confidence"></p>
-        <div id="forecast-legend" class="legend"></div>
-        <div id="forecast"></div>
+    <p id="status" role="status">טוען את הדוחות ואת הארכיון…</p>
+    <div id="dashboard" hidden>
+      <section id="trends" class="panel trend-panel" aria-labelledby="forecast-heading">
+        <div class="trend-heading">
+          <div><h2 id="forecast-heading">הערכות הסתברות לאורך זמן</h2><p id="forecast-note" class="meta"></p></div>
+          <label>אופק התחזית<select id="forecast-mode">
+            <option value="0">יום הפרסום</option>
+            <option value="1">יום אחד מראש</option>
+            <option value="2">יומיים מראש</option>
+            <option value="3">שלושה ימים מראש</option>
+            <option value="4">ארבעה ימים מראש</option>
+            <option value="5">חמישה ימים מראש</option>
+            <option value="6">שישה ימים מראש</option>
+            <option value="weekly">מצטבר עד שבת</option>
+          </select></label>
+        </div>
+        <div id="trends-legend" class="legend"></div>
+        <div class="trend-chart"><canvas id="forecast-chart" role="img" aria-label="הסתברויות לפי תרחיש ותאריך פרסום"></canvas></div>
+        <div class="trend-reading">
+          <label>תאריך פרסום<select id="forecast-date"></select></label>
+          <div id="forecast-values" class="trend-values"></div>
+        </div>
+        <p class="trend-caption">הערכת שיפוט · קו מקווקו מחבר מעל פער בנתונים · הצללה מציינת טווח · עיגול חלול מציין אומדן ששוחזר</p>
       </section>
-      <section class="panel why" aria-labelledby="notes-title">
-        <h2 id="notes-title">מה משפיע על ההערכה</h2>
-        <div id="notes"></div>
+      <section id="daily-report" aria-labelledby="daily-report-heading">
+        <div class="page-heading report-heading">
+          <div><p id="stamp" class="meta"></p><h2 id="daily-report-heading">הדוח היומי</h2></div>
+          <label>דוח לפי תאריך<select id="archive" disabled></select></label>
+        </div>
+        <div id="report">
+          <section class="panel forecast" aria-labelledby="headline">
+            <p class="meta" id="week"></p>
+            <h2 id="headline"></h2>
+            <p class="meta" id="confidence"></p>
+            <div id="forecast-legend" class="legend"></div>
+            <div id="forecast"></div>
+          </section>
+          <section class="panel why" aria-labelledby="notes-title">
+            <h2 id="notes-title">מה משפיע על ההערכה</h2>
+            <div id="notes"></div>
+          </section>
+          <section class="panel" aria-labelledby="change-title">
+            <h2 id="change-title">שינוי מהבדיקה הקודמת</h2>
+            <p class="meta" id="change-caption"></p>
+            <div id="changes"></div>
+            <div id="timeline"></div>
+          </section>
+          <section class="panel" aria-labelledby="market-title">
+            <h2 id="market-title">שינוי בחוזי פולימרקט</h2>
+            <p class="meta">תמחור שוק לחוזים מצטברים</p>
+            <div id="market"></div>
+          </section>
+        </div>
       </section>
-      <section class="panel" aria-labelledby="change-title">
-        <h2 id="change-title">שינוי מהבדיקה הקודמת</h2>
-        <p class="meta" id="change-caption"></p>
-        <div id="changes"></div>
-        <div id="timeline"></div>
-      </section>
-      <section class="panel" aria-labelledby="market-title">
-        <h2 id="market-title">שינוי בחוזי פולימרקט</h2>
-        <p class="meta">תמחור שוק לחוזים מצטברים</p>
-        <div id="market"></div>
+      <section id="market-panel" class="panel trend-panel" aria-labelledby="market-heading">
+        <div class="trend-heading">
+          <div><h2 id="market-heading">ארכיון פולימרקט</h2><p class="meta">תמחור שוק מצטבר בסנטים למניה</p></div>
+          <label>חוזה ותאריך יעד<select id="market-contract" disabled></select></label>
+        </div>
+        <p class="meta" id="market-note"></p>
+        <div id="market-history" hidden>
+          <div class="trend-chart"><canvas id="market-chart" role="img" aria-label="מחירי חוזה פולימרקט לפי תאריך דגימה"></canvas></div>
+          <div class="trend-reading">
+            <label>תאריך דגימה<select id="market-date"></select></label>
+            <div id="market-values" class="trend-values"></div>
+          </div>
+        </div>
       </section>
     </div>
   </main>

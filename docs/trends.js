@@ -245,7 +245,7 @@ function setDates(select, dates, selected) {
   select.value = selected;
 }
 
-function setupForecast(data) {
+export function setupForecast(data, selectReport) {
   const keys = Object.keys(data.reports).sort();
   const dates = allDays(keys[0], keys.at(-1));
   const mode = byId('forecast-mode');
@@ -285,7 +285,12 @@ function setupForecast(data) {
       output.append(p);
     });
     const source = element('a', 'לדוח המקורי');
-    source.href = './?report=' + picker.value;
+    source.href = './?report=' + picker.value + '#daily-report';
+    source.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectReport(picker.value);
+    });
     output.append(source);
   }
   function refreshMode() {
@@ -304,10 +309,10 @@ function setupForecast(data) {
   refreshMode();
 }
 
-function setupMarket(data) {
+export function setupMarket(data) {
   const groups = marketGroups(data);
   if (!groups.length) {
-    byId('market-panel').hidden = true;
+    byId('market-note').textContent = 'אין עדיין דגימות שוק בארכיון.';
     return;
   }
   const contracts = byId('market-contract');
@@ -364,23 +369,7 @@ function setupMarket(data) {
   }
   contracts.addEventListener('change', refreshContract);
   picker.addEventListener('change', render);
+  contracts.disabled = false;
+  byId('market-history').hidden = false;
   refreshContract();
 }
-
-async function start() {
-  const response = await fetch('./iran-risk-data.json', {cache: 'no-cache'});
-  if (!response.ok) throw new Error('Unable to load the archive');
-  const data = await response.json();
-  if (!Object.keys(data.reports).length) {
-    byId('trends-status').textContent = 'אין עדיין דוחות בארכיון.';
-    return;
-  }
-  setupForecast(data);
-  setupMarket(data);
-  byId('trends').hidden = false;
-  byId('trends-status').hidden = true;
-}
-
-start().catch(() => {
-  byId('trends-status').textContent = 'טעינת הטרנדים נכשלה. אפשר לנסות שוב ברענון העמוד.';
-});

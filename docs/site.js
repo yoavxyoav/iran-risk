@@ -1,3 +1,5 @@
+import {setupForecast, setupMarket} from './trends.js?v=dashboard';
+
 const byId = (id) => document.getElementById(id);
 const dateTime = new Intl.DateTimeFormat('he-IL', {
   timeZone: 'Asia/Jerusalem', dateStyle: 'long', timeStyle: 'short'
@@ -253,7 +255,6 @@ function show(data, key) {
   notesSection(report);
   differences(data, report, key, keys);
   marketSection(data, report, key);
-  byId('report').hidden = false;
 }
 
 async function start() {
@@ -268,13 +269,24 @@ async function start() {
   archive.value = dates.includes(requested) ? requested : dates[0];
   show(data, archive.value);
   archive.disabled = false;
-  archive.addEventListener('change', () => {
+
+  function selectReport(key, fromTrend = false) {
+    archive.value = key;
     const url = new URL(location.href);
-    url.searchParams.set('report', archive.value);
+    url.searchParams.set('report', key);
+    if (fromTrend) url.hash = 'daily-report';
     history.replaceState(null, '', url);
-    show(data, archive.value);
-  });
+    show(data, key);
+    if (fromTrend) byId('daily-report').scrollIntoView();
+  }
+
+  archive.addEventListener('change', () => selectReport(archive.value));
+  setupForecast(data, (key) => selectReport(key, true));
+  setupMarket(data);
+  byId('dashboard').hidden = false;
   byId('status').hidden = true;
+  const section = location.hash.slice(1) || (dates.includes(requested) ? 'daily-report' : '');
+  byId(section)?.scrollIntoView();
 }
 
 start().catch(() => { byId('status').textContent = 'טעינת הדוחות נכשלה. אפשר לנסות שוב ברענון העמוד.'; });

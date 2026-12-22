@@ -3,63 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="טרנדים בהערכות הסלמה מול איראן ובתמחור חוזי פולימרקט לאורך זמן.">
   <title>טרנדים · הערכת הסלמה מול איראן</title>
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="trends.css">
-  <script type="module" src="trends.js"></script>
+  <link rel="canonical" href="./">
+  <script>
+    const destination = new URL('./', location.href);
+    destination.search = location.search;
+    destination.hash = location.hash || 'trends';
+    location.replace(destination);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=./#trends"></noscript>
 </head>
 <body>
-  <header class="masthead"><div class="shell masthead-inner">
-    <a href="./">הערכת הסלמה מול איראן</a>
-    <nav class="site-nav" aria-label="ניווט באתר">
-      <a href="./">תחזית</a>
-      <a href="trends.html" aria-current="page">טרנדים</a>
-      <a href="iran-risk-data.json" dir="ltr">JSON</a>
-    </nav>
-  </div></header>
-  <main class="shell">
-    <div class="page-heading">
-      <div><p id="archive-range" class="meta"></p><h1>טרנדים בהערכת הסיכון</h1></div>
-    </div>
-    <p id="trends-status" role="status">טוען את הארכיון…</p>
-    <div id="trends" hidden>
-      <section class="panel trend-panel" aria-labelledby="forecast-heading">
-        <div class="trend-heading">
-          <div><h2 id="forecast-heading">הערכות הסתברות לאורך זמן</h2><p id="forecast-note" class="meta"></p></div>
-          <label>אופק התחזית<select id="forecast-mode">
-            <option value="0">יום הפרסום</option>
-            <option value="1">יום אחד מראש</option>
-            <option value="2">יומיים מראש</option>
-            <option value="3">שלושה ימים מראש</option>
-            <option value="4">ארבעה ימים מראש</option>
-            <option value="5">חמישה ימים מראש</option>
-            <option value="6">שישה ימים מראש</option>
-            <option value="weekly">מצטבר עד שבת</option>
-          </select></label>
-        </div>
-        <div id="trends-legend" class="legend"></div>
-        <div class="trend-chart"><canvas id="forecast-chart" role="img" aria-label="הסתברויות לפי תרחיש ותאריך פרסום"></canvas></div>
-        <div class="trend-reading">
-          <label>תאריך פרסום<select id="forecast-date"></select></label>
-          <div id="forecast-values" class="trend-values"></div>
-        </div>
-        <p class="trend-caption">הערכת שיפוט · קו מקווקו מחבר מעל פער בנתונים · הצללה מציינת טווח · עיגול חלול מציין אומדן ששוחזר</p>
-      </section>
-      <section id="market-panel" class="panel trend-panel" aria-labelledby="market-heading">
-        <div class="trend-heading">
-          <div><h2 id="market-heading">ארכיון פולימרקט</h2><p class="meta">תמחור שוק מצטבר בסנטים למניה</p></div>
-          <label>חוזה ותאריך יעד<select id="market-contract"></select></label>
-        </div>
-        <p class="meta" id="market-note"></p>
-        <div class="trend-chart"><canvas id="market-chart" role="img" aria-label="מחירי חוזה פולימרקט לפי תאריך דגימה"></canvas></div>
-        <div class="trend-reading">
-          <label>תאריך דגימה<select id="market-date"></select></label>
-          <div id="market-values" class="trend-values"></div>
-        </div>
-      </section>
-    </div>
-  </main>
-  <footer class="shell">שעון ישראל · הערכות ונתוני שוק מכל הדוחות הזמינים</footer>
+  <p><a href="./#trends">לגרף הטרנדים</a></p>
 </body>
 </html>

@@ -1,4 +1,7 @@
-#trends { display: grid; gap: 1rem; }
+#dashboard { display: grid; gap: 1rem; }
+#archive-range:not(:empty) { margin-block-start: .35rem; }
+.report-heading { padding-block: .4rem .8rem; }
+#dashboard > section { scroll-margin-block-start: .75rem; }
 .trend-panel { border-block-start: 3px solid #14778a; }
 #market-panel { border-block-start-color: #764986; }
 .trend-heading { display: flex; justify-content: space-between; gap: .8rem 1.5rem; align-items: start; }
