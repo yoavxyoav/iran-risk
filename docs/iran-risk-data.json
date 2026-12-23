@@ -2398,6 +2398,193 @@
           "maxPct": 24
         }
       }
+    },
+    "2026-12-23": {
+      "weekEndsOn": "2026-12-26",
+      "confidence": "low",
+      "summary": {
+        "he": "הצהרת טראמפ אחרי הפגישה עם איזנקוט מורידה את הסיכון המיידי. הפעילות במפרץ עומאן והחיכוך בהורמוז משאירים סיכון לתגובה אמריקאית מוגבלת.",
+        "provenance": "published_report",
+        "sourceUrls": [
+          "https://apnews.com/article/661aee895953eaab69243c6b619f54e3",
+          "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52",
+          "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "https://www.iranintl.com/fa/202612238184",
+          "https://www.dvidshub.net/video/1034164/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+          "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310",
+          "https://www.tasnimnews.ir/fa/news/1405/10/01/3778665/amp",
+          "https://www.iranintl.com/fa/liveblog/iran-conflict-december23",
+          "https://www.reuters.com/business/aerospace-defense/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports-2026-12-22/",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-23",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-25",
+          "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+        ],
+        "items": [
+          {
+            "he": "טראמפ ואיזנקוט נפגשו הלילה לפי שעון ישראל. לפי הפייננשל טיימס, ישראל ואיראן לא החליפו אש ישירה מאז יוני.",
+            "kind": "verified_fact",
+            "sourceUrls": [
+              "https://apnews.com/article/661aee895953eaab69243c6b619f54e3",
+              "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52"
+            ]
+          },
+          {
+            "he": "טראמפ אמר לאחר הפגישה שאין תוכנית מיידית לתקוף באיראן. ההצהרה מפחיתה את הערכת הסיכון לטווח הקצר.",
+            "kind": "statement",
+            "sourceUrls": [
+              "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+              "https://www.iranintl.com/fa/202612238184"
+            ]
+          },
+          {
+            "he": "פיקוד המרכז האמריקאי פרסם תיעוד של פגיעה בספינת סוחר במפרץ עומאן. הפעולה בים והחיכוך סביב הורמוז משאירים סיכון לתגובה אמריקאית מוגבלת בשטח איראן.",
+            "kind": "verified_fact",
+            "sourceUrls": [
+              "https://www.dvidshub.net/video/1034164/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+              "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
+            ]
+          },
+          {
+            "he": "חיל הים האיראני ייחס למוקשים שריפות במכליות במזרח מצר הורמוז. מדובר בטענה רשמית על נסיבות הפגיעה.",
+            "kind": "statement",
+            "sourceUrls": [
+              "https://www.tasnimnews.ir/fa/news/1405/10/01/3778665/amp",
+              "https://www.iranintl.com/fa/liveblog/iran-conflict-december23"
+            ]
+          },
+          {
+            "he": "הדיווחים על היערכות ישראלית לתקיפה ב־9 בדצמבר מתייחסים לתוכנית שלא יצאה לפועל לפי רויטרס.",
+            "kind": "recycled_report",
+            "sourceUrls": [
+              "https://www.reuters.com/business/aerospace-defense/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports-2026-12-22/"
+            ]
+          },
+          {
+            "he": "שלושה חוזים רלוונטיים נדגמו עד שבת. צד No מתמחר פגיעה ישירה העומדת בתנאים בין ישראל לאיראן או תקיפה אמריקאית העומדת בתנאים בשטח איראן. כל חלון אירוע מסתיים ב־22:29 שעון ישראל ביום היעד. היום נדגם אמצע מרווח והדגימה הקודמת שוחזרה מהיסטוריית שוק. אין שינוי חתום בר־השוואה בשיטה זהה.",
+            "kind": "assessment",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-23",
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-25",
+              "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+            ]
+          },
+          {
+            "he": "23.12 · שבירת הפסקת האש ישראל–איראן · צד No · היום 0.85¢ ב־10:03:41 · קודם 0.6¢ מהיסטוריית השוק.",
+            "kind": "assessment",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-23"
+            ]
+          },
+          {
+            "he": "25.12 · שבירת הפסקת האש ישראל–איראן · צד No · היום 2.5¢ ב־10:03:41 · קודם 2.5¢ מהיסטוריית השוק.",
+            "kind": "assessment",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-25"
+            ]
+          },
+          {
+            "he": "25.12 · תקיפה אמריקאית העומדת בתנאי החוזה · צד No · היום 8.5¢ ב־10:03:42 · קודם 17.5¢ מהיסטוריית השוק.",
+            "kind": "assessment",
+            "sourceUrls": [
+              "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+            ]
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-23",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.1,
+              "maxPct": 0.25
+            },
+            "directIsraelIran": {
+              "minPct": 0.2,
+              "maxPct": 0.45
+            },
+            "limitedUsStrike": {
+              "minPct": 1,
+              "maxPct": 2.5
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-24",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.15,
+              "maxPct": 0.35
+            },
+            "directIsraelIran": {
+              "minPct": 0.3,
+              "maxPct": 0.6
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-25",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.15,
+              "maxPct": 0.35
+            },
+            "directIsraelIran": {
+              "minPct": 0.3,
+              "maxPct": 0.6
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-26",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.15,
+              "maxPct": 0.4
+            },
+            "directIsraelIran": {
+              "minPct": 0.3,
+              "maxPct": 0.65
+            },
+            "limitedUsStrike": {
+              "minPct": 2,
+              "maxPct": 4
+            }
+          }
+        }
+      ],
+      "qualityNotes": [
+        "הערכת שיפוט בביטחון נמוך. חלון יום רביעי מתחיל בשעת פרסום העדכון ומסתיים בחצות שעון ישראל. בבדיקת 22 בדצמבר ההערכה ליום רביעי כיסתה יממה מלאה.",
+        "הפרשי תחזית מחושבים בין אמצעי הטווחים לאותו תאריך יעד ותרחיש. קיימת רק השוואה אחת לאותם תאריכי יעד השבוע."
+      ],
+      "publishedAt": "2026-12-23T10:04:42+02:00",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 0.55,
+          "maxPct": 1.35
+        },
+        "directIsraelIran": {
+          "minPct": 1.1,
+          "maxPct": 2.3
+        },
+        "limitedUsStrike": {
+          "minPct": 7,
+          "maxPct": 14.5
+        }
+      },
+      "coverage": "all_daily_targets"
     }
   },
   "marketObservations": {
@@ -3215,6 +3402,50 @@
         "provenance": "market_price_history",
         "contractId": "7745903",
         "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "observedAt": "2026-12-23T10:03:41+02:00",
+        "targetDate": "2026-12-23",
+        "eventWindowEndsAt": "2026-12-23T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 0.85,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "7796169",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-23",
+        "observedLocalTime": "10:03:41"
+      },
+      {
+        "observedAt": "2026-12-23T10:03:41+02:00",
+        "targetDate": "2026-12-25",
+        "eventWindowEndsAt": "2026-12-25T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.5,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "7485809",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-25",
+        "observedLocalTime": "10:03:41"
+      },
+      {
+        "observedAt": "2026-12-23T10:03:42+02:00",
+        "targetDate": "2026-12-25",
+        "eventWindowEndsAt": "2026-12-25T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 8.5,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "7745903",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
+        "observedLocalTime": "10:03:42"
       }
     ]
   },
