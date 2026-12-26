@@ -2875,6 +2875,118 @@
         }
       },
       "coverage": "all_daily_targets"
+    },
+    "2026-12-26": {
+      "weekEndsOn": "2026-12-26",
+      "confidence": "low",
+      "summary": {
+        "he": "הערכת השיפוט לחידוש מערכה רחבה עד חצות שבת היא 0.07%–0.20%, בביטחון נמוך. החיכוך הימי נמשך.",
+        "provenance": "published_report",
+        "sourceUrls": [
+          "https://t.me/s/idf_telegram",
+          "https://warnpoint.com/tracker/israel-iran",
+          "https://mobil.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+          "https://qna.org.qa/en/news/news-details?date=26%2F12%2F2026&id=qatar-sends-two-identical-letters-to-un-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal",
+          "https://www.iranintl.com/202612262805",
+          "https://tass.com/world/2241437",
+          "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+          "https://www.reuters.com/business/aerospace-defense/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports-2026-12-22/",
+          "https://menatoday.info/news/israel-vows-response-to-iran-missile-attack-as-fears-of-conflict-escalation-rise",
+          "https://polymarket.com/israel",
+          "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-28"
+        ],
+        "items": [
+          {
+            "kind": "assessment",
+            "he": "בדיווחי הבוקר לא נמצא אישור לתקיפה ישירה חדשה בין ישראל לאיראן. הערכות השבת ירדו בעיקר משום שחלון התחזית התקצר ליתרת היום.",
+            "sourceUrls": [
+              "https://t.me/s/idf_telegram",
+              "https://warnpoint.com/tracker/israel-iran"
+            ]
+          },
+          {
+            "kind": "verified_fact",
+            "he": "ב־25.12 דיווח UKMTO על פגיעה במכלית מול סעודיה. קטר פנתה לאו״ם וייחסה לאיראן פגיעה במכלית שלה מוקדם יותר השבוע. החיכוך הימי משאיר סיכון לתגובה אמריקאית מוגבלת.",
+            "sourceUrls": [
+              "https://mobil.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-saudi-arabia-ukmto/4171179",
+              "https://qna.org.qa/en/news/news-details?date=26%2F12%2F2026&id=qatar-sends-two-identical-letters-to-un-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal"
+            ]
+          },
+          {
+            "kind": "statement",
+            "he": "שר החוץ האיראני עראקצ׳י אמר שאין מגעים רציניים להפסקת אש עם וושינגטון. הדיווחים בישראל עסקו בבדיקת ההכנות לתקיפה שנשקלה ב־9.12.",
+            "sourceUrls": [
+              "https://www.iranintl.com/202612262805",
+              "https://tass.com/world/2241437",
+              "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+              "https://www.reuters.com/business/aerospace-defense/netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports-2026-12-22/"
+            ]
+          },
+          {
+            "kind": "recycled_report",
+            "he": "הכותרת על תגובת נתניהו למטח איראני ממחזרת דיווח על אירוע מאוקטובר 2024.",
+            "sourceUrls": [
+              "https://menatoday.info/news/israel-vows-response-to-iran-missile-attack-as-fears-of-conflict-escalation-rise"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "פולימרקט: אין חוזים רלוונטיים שחלון האירוע שלהם עדיין פתוח ומסתיים עד מוצאי שבת.",
+            "sourceUrls": [
+              "https://polymarket.com/israel",
+              "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "מחוץ לשבוע: צד No בחוזה שבירת הפסקת האש ישראל–איראן תומחר ב־3.15¢ ב־10:06:13. החוזה מודד פגיעה ישירה העומדת בתנאיו מפתיחתו עד יום שני 28.12 ב־22:29 שעון ישראל.",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-28"
+            ]
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-26",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.07,
+              "maxPct": 0.2
+            },
+            "directIsraelIran": {
+              "minPct": 0.15,
+              "maxPct": 0.35
+            },
+            "limitedUsStrike": {
+              "minPct": 1,
+              "maxPct": 2.5
+            }
+          }
+        }
+      ],
+      "qualityNotes": [
+        "תחזית שבת מתחילה בשעת הפרסום. בדוח 25.12 הוערכה שבת מלאה. השינויים מחושבים בין אמצעי הטווחים.",
+        "חוזה ארה״ב ל־25.12 עדיין הופיע בשוק בזמן הבדיקה, אך חלון האירוע לפי הכללים הסתיים ב־25.12 ב־22:29 שעון ישראל."
+      ],
+      "publishedAt": "2026-12-26T10:06:57+02:00",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 0.07,
+          "maxPct": 0.2
+        },
+        "directIsraelIran": {
+          "minPct": 0.15,
+          "maxPct": 0.35
+        },
+        "limitedUsStrike": {
+          "minPct": 1,
+          "maxPct": 2.5
+        }
+      },
+      "coverage": "all_daily_targets"
     }
   },
   "marketObservations": {
@@ -3805,7 +3917,8 @@
         "bidCents": 2.6,
         "askCents": 2.8
       }
-    ]
+    ],
+    "2026-12-26": []
   },
   "noPublishedUpdateDates": [
     "2026-12-07",
