@@ -2987,6 +2987,235 @@
         }
       },
       "coverage": "all_daily_targets"
+    },
+    "2026-12-27": {
+      "weekEndsOn": "2027-01-02",
+      "confidence": "low",
+      "summary": {
+        "he": "הערכת שיפוט בביטחון נמוך לחידוש מערכה רחבה עד שבת 2.1: 1.7%–3.9%. האישור על חיסול בכיר חיזבאללה מעלה את סיכון התגובה האיראנית. החיכוך הימי משאיר סיכון לפעולה אמריקאית מוגבלת.",
+        "provenance": "published_report",
+        "sourceUrls": [
+          "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/",
+          "https://www.iranintl.com/fa/202612265453",
+          "https://www.reuters.com/world/middle-east/trump-says-new-israel-iran-strikes-wont-affect-peace-deal-2026-06-08/",
+          "https://t.me/s/idf_telegram",
+          "https://warnpoint.com/tracker/israel-iran",
+          "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+          "https://timesofindia.indiatimes.com/world/middle-east/hormuz-tensions-persist-as-irgc-claims-four-oil-tankers-hit-mines-and-caught-fire-on-friday/articleshow/137051047.cms",
+          "https://irna.com/en/news/86359972/",
+          "https://www.tasnimnews.ir/fa/news/1405/10/05/3781688/",
+          "https://apnews.com/article/661aee895953eaab69243c6b619f54e3",
+          "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+          "https://t.me/s/idf_telegram/21858",
+          "https://www.idf.il/333883/",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-28",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-31-415",
+          "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
+        ],
+        "items": [
+          {
+            "kind": "verified_fact",
+            "he": "ב־27.12 אישר חיזבאללה שבילאל אבו עיסא נהרג בתקיפה הישראלית ליד ביירות בליל שבת. ביוני איראן כבר הגיבה בירי ישיר על תקיפה באזור ביירות. התקדים מעלה את סיכון התגובה, ובמקורות שנבדקו עדיין אין אימות לתקיפה ישירה חדשה.",
+            "sourceUrls": [
+              "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/",
+              "https://www.iranintl.com/fa/202612265453",
+              "https://www.reuters.com/world/middle-east/trump-says-new-israel-iran-strikes-wont-affect-peace-deal-2026-06-08/",
+              "https://t.me/s/idf_telegram",
+              "https://warnpoint.com/tracker/israel-iran"
+            ]
+          },
+          {
+            "kind": "verified_fact",
+            "he": "עיראק העלתה כוננות לאחר איומי כתאא׳ב חיזבאללה ליד שגרירות ארה״ב. משמרות המהפכה טענו לפגיעת מוקשים במכליות בהורמוז. החיכוך סביב הספנות משאיר סיכון לתגובה אמריקאית מוגבלת.",
+            "sourceUrls": [
+              "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+              "https://timesofindia.indiatimes.com/world/middle-east/hormuz-tensions-persist-as-irgc-claims-four-oil-tankers-hit-mines-and-caught-fire-on-friday/articleshow/137051047.cms"
+            ]
+          },
+          {
+            "kind": "statement",
+            "he": "עראקצ׳י אמר שאיראן דבקה באמנה למניעת הפצת נשק גרעיני. טראמפ אמר ב־22.12 שאין תוכנית מיידית לפעולה חדשה נגד איראן.",
+            "sourceUrls": [
+              "https://irna.com/en/news/86359972/",
+              "https://www.tasnimnews.ir/fa/news/1405/10/05/3781688/",
+              "https://apnews.com/article/661aee895953eaab69243c6b619f54e3",
+              "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            ]
+          },
+          {
+            "kind": "recycled_report",
+            "he": "הודעת צה״ל על גל תקיפות בטהראן שהופיעה מחדש בחיפוש מתייחסת למרץ 2026.",
+            "sourceUrls": [
+              "https://t.me/s/idf_telegram/21858",
+              "https://www.idf.il/333883/"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "שלושה חוזי פולימרקט מתאימים. צד No בחוזי ישראל–איראן מודד פגיעה ישירה שעומדת בכללים, ובחוזה ארה״ב הוא מודד פגיעה אמריקאית מתאימה בשטח איראן, לרבות במסגרת מתקפה רחבה. החלונות מצטברים מפתיחת החוזה עד 22:29 שעון ישראל ביום היעד.",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-28",
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-31-415",
+              "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "בדוח של 26.12 נרשם מחיר 3.15¢ בשעה 10:06:13 לחוזה ישראל–איראן ל־28.12, בלי תיעוד שיטת הדגימה. אין מדגם קודם תואם לשני חוזי 31.12. מחירי העבר לא שוחזרו מהיסטוריית השוק.",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-28"
+            ]
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2026-12-27",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.4
+            },
+            "directIsraelIran": {
+              "minPct": 0.5,
+              "maxPct": 1.1
+            },
+            "limitedUsStrike": {
+              "minPct": 0.8,
+              "maxPct": 1.7
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-28",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.7
+            },
+            "directIsraelIran": {
+              "minPct": 0.8,
+              "maxPct": 1.6
+            },
+            "limitedUsStrike": {
+              "minPct": 1.2,
+              "maxPct": 2.6
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-29",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.8,
+              "maxPct": 1.6
+            },
+            "limitedUsStrike": {
+              "minPct": 1.3,
+              "maxPct": 2.8
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-30",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.3,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.7,
+              "maxPct": 1.4
+            },
+            "limitedUsStrike": {
+              "minPct": 1.3,
+              "maxPct": 2.9
+            }
+          }
+        },
+        {
+          "targetDate": "2026-12-31",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.6
+            },
+            "directIsraelIran": {
+              "minPct": 0.6,
+              "maxPct": 1.3
+            },
+            "limitedUsStrike": {
+              "minPct": 1.3,
+              "maxPct": 3
+            }
+          }
+        },
+        {
+          "targetDate": "2027-01-01",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 0.6,
+              "maxPct": 1.2
+            },
+            "limitedUsStrike": {
+              "minPct": 1.2,
+              "maxPct": 2.9
+            }
+          }
+        },
+        {
+          "targetDate": "2027-01-02",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.2,
+              "maxPct": 0.5
+            },
+            "directIsraelIran": {
+              "minPct": 0.6,
+              "maxPct": 1.2
+            },
+            "limitedUsStrike": {
+              "minPct": 1.2,
+              "maxPct": 2.9
+            }
+          }
+        }
+      ],
+      "qualityNotes": [
+        "זהו הדוח הראשון לשבוע 27.12–2.1. אין הערכה קודמת לאותם תאריכי יעד.",
+        "הסתברות היום מתייחסת ליתרת יום ראשון משעת הפרסום. סכומי הטווחים השבועיים חושבו בנפרד לכל תרחיש."
+      ],
+      "publishedAt": "2026-12-27T10:04:47+02:00",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 1.7,
+          "maxPct": 3.9
+        },
+        "directIsraelIran": {
+          "minPct": 4.6,
+          "maxPct": 9.4
+        },
+        "limitedUsStrike": {
+          "minPct": 8.3,
+          "maxPct": 18.8
+        }
+      },
+      "coverage": "all_daily_targets"
     }
   },
   "marketObservations": {
@@ -3918,7 +4147,57 @@
         "askCents": 2.8
       }
     ],
-    "2026-12-26": []
+    "2026-12-26": [],
+    "2026-12-27": [
+      {
+        "observedAt": "2026-12-27T10:02:42+02:00",
+        "observedLocalTime": "10:02:42",
+        "targetDate": "2026-12-28",
+        "eventWindowEndsAt": "2026-12-28T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 2.95,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "7687065",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-28",
+        "bidCents": 2.7,
+        "askCents": 3.2
+      },
+      {
+        "observedAt": "2026-12-27T10:02:42+02:00",
+        "observedLocalTime": "10:02:42",
+        "targetDate": "2026-12-31",
+        "eventWindowEndsAt": "2026-12-31T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 5.5,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "3399468",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963/israel-x-iran-ceasefire-continues-through-december-31-415",
+        "bidCents": 5,
+        "askCents": 6
+      },
+      {
+        "observedAt": "2026-12-27T10:02:42+02:00",
+        "observedLocalTime": "10:02:42",
+        "targetDate": "2026-12-31",
+        "eventWindowEndsAt": "2026-12-31T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 13,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "7488575",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+        "bidCents": 12,
+        "askCents": 14
+      }
+    ]
   },
   "noPublishedUpdateDates": [
     "2026-12-07",
