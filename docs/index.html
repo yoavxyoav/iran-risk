@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="הערכת סיכון יומית להסלמה מול איראן, תמחור שוק וארכיון דוחות.">
   <title>הערכת הסלמה מול איראן</title>
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="trends.css?v=dashboard">
-  <script type="module" src="site.js?v=dashboard"></script>
+  <link rel="stylesheet" href="site.css?v=charts-2">
+  <link rel="stylesheet" href="trends.css?v=charts-2">
+  <script type="module" src="site.js?v=charts-2"></script>
 </head>
 <body>
   <header class="masthead"><div class="shell masthead-inner">
     <a href="./">הערכת הסלמה מול איראן</a>
     <nav class="site-nav" aria-label="ניווט בעמוד">
-      <a href="#trends">טרנדים</a>
       <a href="#daily-report">דוח יומי</a>
+      <a href="#trends">טרנדים</a>
       <a href="#market-panel">פולימרקט</a>
       <a href="iran-risk-data.json" dir="ltr">JSON</a>
     </nav>
@@ -25,6 +25,36 @@
     </div>
     <p id="status" role="status">טוען את הדוחות ואת הארכיון…</p>
     <div id="dashboard" hidden>
+      <section id="daily-report" aria-labelledby="daily-report-heading">
+        <div class="page-heading report-heading">
+          <div><p id="stamp" class="meta"></p><h2 id="daily-report-heading">הדוח היומי</h2></div>
+          <label>דוח לפי תאריך<select id="archive" disabled></select></label>
+        </div>
+        <div id="report">
+          <section class="panel forecast" aria-labelledby="headline">
+            <p class="meta" id="week"></p>
+            <h2 id="headline"></h2>
+            <p class="meta" id="confidence"></p>
+            <div id="forecast-legend" class="legend"></div>
+            <div id="forecast"></div>
+          </section>
+          <section class="panel" aria-labelledby="change-title">
+            <h2 id="change-title">שינוי מהבדיקה הקודמת</h2>
+            <p class="meta" id="change-caption"></p>
+            <div id="changes"></div>
+          </section>
+          <section class="panel" id="timeline" aria-label="התפתחות השינוי בתחזיות"></section>
+          <section class="panel" aria-labelledby="market-title">
+            <h2 id="market-title">שינוי בחוזי פולימרקט</h2>
+            <p class="meta">תמחור שוק לחוזים מצטברים · לא הערכת הסתברות יומית</p>
+            <div id="market"></div>
+          </section>
+          <section class="panel why" aria-labelledby="notes-title">
+            <h2 id="notes-title">מה משפיע על ההערכה</h2>
+            <div id="notes"></div>
+          </section>
+        </div>
+      </section>
       <section id="trends" class="panel trend-panel" aria-labelledby="forecast-heading">
         <div class="trend-heading">
           <div><h2 id="forecast-heading">הערכות הסתברות לאורך זמן</h2><p id="forecast-note" class="meta"></p></div>
@@ -47,36 +77,6 @@
         </div>
         <p class="trend-caption">הערכת שיפוט · קו מקווקו מחבר מעל פער בנתונים · הצללה מציינת טווח · עיגול חלול מציין אומדן ששוחזר</p>
       </section>
-      <section id="daily-report" aria-labelledby="daily-report-heading">
-        <div class="page-heading report-heading">
-          <div><p id="stamp" class="meta"></p><h2 id="daily-report-heading">הדוח היומי</h2></div>
-          <label>דוח לפי תאריך<select id="archive" disabled></select></label>
-        </div>
-        <div id="report">
-          <section class="panel forecast" aria-labelledby="headline">
-            <p class="meta" id="week"></p>
-            <h2 id="headline"></h2>
-            <p class="meta" id="confidence"></p>
-            <div id="forecast-legend" class="legend"></div>
-            <div id="forecast"></div>
-          </section>
-          <section class="panel why" aria-labelledby="notes-title">
-            <h2 id="notes-title">מה משפיע על ההערכה</h2>
-            <div id="notes"></div>
-          </section>
-          <section class="panel" aria-labelledby="change-title">
-            <h2 id="change-title">שינוי מהבדיקה הקודמת</h2>
-            <p class="meta" id="change-caption"></p>
-            <div id="changes"></div>
-            <div id="timeline"></div>
-          </section>
-          <section class="panel" aria-labelledby="market-title">
-            <h2 id="market-title">שינוי בחוזי פולימרקט</h2>
-            <p class="meta">תמחור שוק לחוזים מצטברים</p>
-            <div id="market"></div>
-          </section>
-        </div>
-      </section>
       <section id="market-panel" class="panel trend-panel" aria-labelledby="market-heading">
         <div class="trend-heading">
           <div><h2 id="market-heading">ארכיון פולימרקט</h2><p class="meta">תמחור שוק מצטבר בסנטים למניה</p></div>
@@ -96,3 +96,4 @@
   <footer class="shell">שעון ישראל · דוחות ונתוני שוק בארכיון</footer>
 </body>
 </html>
+

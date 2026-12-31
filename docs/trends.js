@@ -18,7 +18,7 @@ const methods = {
   midpoint: 'אמצע מרווח', approx_midpoint: 'אמצע מרווח משוער', ask: 'מחיר היצע',
   bid: 'מחיר ביקוש', last_trade: 'עסקה אחרונה', reported_price: 'מחיר מדווח'
 };
-const palette = ['#14637d', '#087562', '#a64723'];
+import {scenarioColors as palette} from './charts.js?v=charts-2';
 const marketColor = '#764986';
 const byId = (id) => document.getElementById(id);
 const dateMs = (date) => Date.parse(date + 'T12:00:00Z');
@@ -373,3 +373,4 @@ export function setupMarket(data) {
   byId('market-history').hidden = false;
   refreshContract();
 }
+
