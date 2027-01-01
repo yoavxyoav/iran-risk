@@ -3912,6 +3912,131 @@
         }
       },
       "coverage": "all_daily_targets"
+    },
+    "2027-01-01": {
+      "weekEndsOn": "2027-01-02",
+      "confidence": "low",
+      "summary": {
+        "he": "חידוש מערכה רחבה עד סוף שבת 2.1 מוערך ב־1%–2.5%, בביטחון נמוך. הצהרת טראמפ על היעדר פעולה מיידית ותכנון שיחות אזוריות מפחיתים את ההערכה ביחס לאתמול. החיכוך הימי וההיערכות משמרים סיכון לתקיפה מוגבלת.",
+        "provenance": "published_report",
+        "sourceUrls": [
+          "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+          "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
+          "https://www.iranintl.com/fa/liveblog/iran-conflict-january01",
+          "https://tasnimnews.ir/fa/news/1405/10/11/3786025/%D8%AE%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%B5%D8%AF%D8%A7-%D9%88-%D8%B3%DB%8C%D9%85%D8%A7-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%A8%D9%86%D8%AF%D8%B1%D8%B9%D8%A8%D8%A7%D8%B3-%D9%87%DB%8C%DA%86-%DA%AF%D9%88%D9%86%D9%87-%D8%A7%D8%B5%D8%A7%D8%A8%D8%AA%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA",
+          "https://www.ukmto.org/-/media/ukmto/products/20261231-ukmto_warning_283-26.pdf?rev=b6cc17d9e46d4355bf08e4604a464736#page=1",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-1-2027",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-2-2027",
+          "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
+        ],
+        "items": [
+          {
+            "kind": "statement",
+            "he": "טראמפ אמר הלילה שאין פעולה מיידית מתוכננת, אך לא שלל תמיכה בתקיפה ישראלית. משרד החוץ האיראני הודיע על כוונה לארח שיחות אזוריות בתחילת השבוע הבא. שני האותות מורידים את הסיכון המיידי לעומת אתמול, אך אינם ערובה.",
+            "sourceUrls": [
+              "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
+              "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
+              "https://www.iranintl.com/fa/liveblog/iran-conflict-january01"
+            ]
+          },
+          {
+            "kind": "unconfirmed_report",
+            "he": "דיווחים חדשים על קולות פיצוץ בדרום איראן לא אומתו כתקיפה. מושל הורמוזגאן הכחיש פגיעה בנמל התעופה, ובכירים אמריקאים הכחישו תקיפה אמריקאית הלילה. אין אימות לחידוש מערכה ישראלית–איראנית.",
+            "sourceUrls": [
+              "https://tasnimnews.ir/fa/news/1405/10/11/3786025/%D8%AE%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%B5%D8%AF%D8%A7-%D9%88-%D8%B3%DB%8C%D9%85%D8%A7-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%A8%D9%86%D8%AF%D8%B1%D8%B9%D8%A8%D8%A7%D8%B3-%D9%87%DB%8C%DA%86-%DA%AF%D9%88%D9%86%D9%87-%D8%A7%D8%B5%D8%A7%D8%A8%D8%AA%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA",
+              "https://www.iranintl.com/fa/liveblog/iran-conflict-january01"
+            ]
+          },
+          {
+            "kind": "verified_fact",
+            "he": "UKMTO קיבל דיווח מקברניט מכלית על פיצוץ בעקבות פגיעת עצם לא מזוהה סמוך לעומאן בלילה. זהו דיווח רשמי על תקרית ימית חדשה, לא אימות של האחראי. הסיכון לתגובה אמריקאית נותר גבוה יחסית.",
+            "sourceUrls": [
+              "https://www.ukmto.org/-/media/ukmto/products/20261231-ukmto_warning_283-26.pdf?rev=b6cc17d9e46d4355bf08e4604a464736#page=1"
+            ]
+          },
+          {
+            "kind": "recycled_report",
+            "he": "דיווח מודיעין גלוי על עבודות הגנה באתר גרעיני איראני מבוסס על תצלומים מ־5 עד 21 בדצמבר; הוא איננו עדות לתקיפה או החלטה חדשה הלילה.",
+            "sourceUrls": [
+              "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "פולימרקט: שבירת הפסקת אש ישראל–איראן (No) עד 1.1 ו־2.1 ב־22:29 שעון ישראל – אמצעי מרווח 4.35¢ ו־9.5¢ לעומת 9¢ ו־15¢ אתמול; שינוי ‎−4.65 ו־−5.5 נקודות אחוז. החוזים מודדים תקיפה ישירה שעומדת בכללים, מתחילת חלונם ועד יעדם.",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-1-2027",
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-2-2027"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "חוזה אמריקאי חדש: No – 18¢, לתקיפה אמריקאית כשירה שפוגעת בשטח איראן, גם כחלק ממערכה רחבה, מ־31.12 ב־22:30 עד 2.1 ב־22:29 שעון ישראל. אין דגימה קודמת בת־השוואה. תמחור השוק אינו תחזית יומית.",
+            "sourceUrls": [
+              "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
+            ]
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2027-01-01",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.4,
+              "maxPct": 1
+            },
+            "directIsraelIran": {
+              "minPct": 1,
+              "maxPct": 3
+            },
+            "limitedUsStrike": {
+              "minPct": 2.5,
+              "maxPct": 6
+            }
+          }
+        },
+        {
+          "targetDate": "2027-01-02",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": {
+              "minPct": 0.6,
+              "maxPct": 1.5
+            },
+            "directIsraelIran": {
+              "minPct": 2,
+              "maxPct": 4.5
+            },
+            "limitedUsStrike": {
+              "minPct": 4,
+              "maxPct": 9
+            }
+          }
+        }
+      ],
+      "qualityNotes": [
+        "התחזיות הן הערכות שיפוט בביטחון נמוך, להתחלה ראשונה בכל תאריך. חלון יום שישי התקצר לעומת יממה מלאה בבדיקה הקודמת.",
+        "השוואות לאותו תאריך יעד ותרחיש לפי אמצעי הטווחים.",
+        "תמחור שוק: אמצע מרווח צד No, לפי ספר ההוראות הבינארי. לחוזה האמריקאי החדש אין מחיר קודם תואם; זוהה באמצעות קישור החוזה."
+      ],
+      "publishedAt": "2027-01-01T10:01:48+02:00",
+      "coverage": "all_daily_targets",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": {
+          "minPct": 1,
+          "maxPct": 2.5
+        },
+        "directIsraelIran": {
+          "minPct": 3,
+          "maxPct": 7.5
+        },
+        "limitedUsStrike": {
+          "minPct": 6.5,
+          "maxPct": 15
+        }
+      }
     }
   },
   "marketObservations": {
@@ -5076,6 +5201,55 @@
         "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-2-2027",
         "bidCents": 14,
         "askCents": 16
+      }
+    ],
+    "2027-01-01": [
+      {
+        "observedAt": "2027-01-01T10:00:17+02:00",
+        "observedLocalTime": "10:00:17",
+        "targetDate": "2027-01-01",
+        "eventWindowEndsAt": "2027-01-01T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 4.35,
+        "bidCents": 4.1,
+        "askCents": 4.6,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "8139999",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-1-2027"
+      },
+      {
+        "observedAt": "2027-01-01T10:00:17+02:00",
+        "observedLocalTime": "10:00:17",
+        "targetDate": "2027-01-02",
+        "eventWindowEndsAt": "2027-01-02T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "israel_iran_ceasefire_break",
+        "outcome": "No",
+        "priceCents": 9.5,
+        "bidCents": 9,
+        "askCents": 10,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractId": "8139997",
+        "contractUrl": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-2-2027"
+      },
+      {
+        "observedAt": "2027-01-01T10:00:24+02:00",
+        "observedLocalTime": "10:00:24",
+        "targetDate": "2027-01-02",
+        "eventWindowEndsAt": "2027-01-02T22:29:00+02:00",
+        "withinReportWeek": true,
+        "event": "us_qualifying_strike_in_iran",
+        "outcome": "No",
+        "priceCents": 18,
+        "bidCents": 17,
+        "askCents": 19,
+        "method": "midpoint",
+        "provenance": "market_snapshot",
+        "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
       }
     ]
   },
