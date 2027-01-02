@@ -4037,6 +4037,92 @@
           "maxPct": 15
         }
       }
+    },
+    "2027-01-02": {
+      "publishedAt": "2027-01-02T10:01:01+02:00",
+      "weekEndsOn": "2027-01-02",
+      "coverage": "partial",
+      "confidence": "high",
+      "cumulativeThroughEndOfWeek": {
+        "broadCampaign": null,
+        "directIsraelIran": null,
+        "limitedUsStrike": null
+      },
+      "summary": {
+        "he": "מערכה רחבה ועימות ישיר בין ישראל לאיראן כבר התממשו בשבוע הנוכחי, לפני פרסום העדכון. אין עוד תחזית התחלה ראשונה בת־השוואה להיום. לתקיפה אמריקאית מוגבלת נפרדת אין בסיס להערכה מספרית בזמן מערכה רחבה.",
+        "provenance": "published_report",
+        "sourceUrls": [
+          "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/",
+          "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+          "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "https://www.tasnimnews.ir/fa/news/1405/10/12/3786652/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%AE%D8%A7%D8%AA%D9%85-%D8%A7%D9%84%D8%A7%D9%86%D8%A8%DB%8C%D8%A7-%D9%BE%D8%A7%D8%B3%D8%AE-%DA%A9%D9%88%D8%A8%D9%86%D8%AF%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF",
+          "https://www.iranintl.com/fa/liveblog/iran-conflict-january02",
+          "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
+          "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3",
+          "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-2-2027",
+          "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
+        ],
+        "items": [
+          {
+            "kind": "verified_fact",
+            "he": "ישראל וארה״ב חידשו מערכה צבאית רחבה באיראן. צה״ל אישר תקיפות מתמשכות ושיגורים ישירים מאיראן לעבר ישראל; AP ורויטרס אימתו את חידוש המערכה ואת התגובה האיראנית. שני התרחישים התממשו כבר לפני פרסום העדכון.",
+            "sourceUrls": [
+              "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/",
+              "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+              "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            ]
+          },
+          {
+            "kind": "statement",
+            "he": "בטסנים, מתוך איראן ובפרסית, פורסמה הודעת דובר הפיקוד האיראני המאשרת שתגובה צבאית החלה. איראן אינטרנשיונל בפרסית דיווחה על הצהרת שר החוץ האיראני בדבר המשך הלחימה. הפרטים על תוצאות התקיפות עדיין אינם מלאים.",
+            "sourceUrls": [
+              "https://www.tasnimnews.ir/fa/news/1405/10/12/3786652/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%AE%D8%A7%D8%AA%D9%85-%D8%A7%D9%84%D8%A7%D9%86%D8%A8%DB%8C%D8%A7-%D9%BE%D8%A7%D8%B3%D8%AE-%DA%A9%D9%88%D8%A8%D9%86%D8%AF%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF",
+              "https://www.iranintl.com/fa/liveblog/iran-conflict-january02"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "הערכת אתמול ליום שבת הייתה 0.6%–1.5% למערכה רחבה, 2%–4.5% לעימות ישיר ו־4%–9% לתקיפה אמריקאית מוגבלת. ההערכה למערכה הייתה נמוכה והתממשה. היום אין תחזית התחלה חדשה בת־השוואה לשני התרחישים הראשונים שכבר התרחשו; אין בסיס סביר להערכת תקיפה אמריקאית מוגבלת נפרדת בזמן מערכה רחבה. לכן ערכי התחזית חסרים ולא מחושב הפרש חדש.",
+            "sourceUrls": [
+              "https://www.idf.il/en/mini-sites/iran-israel-war-2027/live-updates-iran-israel-war-2027/live-updates-iran-israel-war-2027-january-2/",
+              "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+              "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            ]
+          },
+          {
+            "kind": "recycled_report",
+            "he": "הצהרת טראמפ מאתמול על היעדר תקיפה מיידית קדמה למערכה ואינה משקפת את המצב הנוכחי. סקירת המודיעין הגלוי האחרונה של ISW/CTP מ־31.12 נכתבה לפני חידוש הלחימה, והעדכון הבא מתוכנן ל־4.1.",
+            "sourceUrls": [
+              "https://www.mako.co.il/news-military/2027_q1/Article-58a28c5f70fc2a1034.htm",
+              "https://www.criticalthreats.org/analysis/iran-update-december-31-2026-6b36e8c3f09b3"
+            ]
+          },
+          {
+            "kind": "assessment",
+            "he": "פולימרקט נבדק הבוקר. חוזי 2.1 מודדים פעולה צבאית ישירה כשירה במצטבר עד 22:29 שעון ישראל; החוזה האמריקאי כולל גם פעולה במסגרת מערכה רחבה. בחוזה ישראל–איראן הוצע No להכרעה, ובחוזה האמריקאי הוצג No. לא אומתו הצעות קנייה ומכירה פעילות ובנות־השוואה לחוזים שנותרו השבוע; לא נרשמה תצפית שוק חדשה או שינוי במחיר.",
+            "sourceUrls": [
+              "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126/israel-x-iran-ceasefire-continues-through-january-2-2027",
+              "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
+            ]
+          }
+        ]
+      },
+      "forecast": [
+        {
+          "targetDate": "2027-01-02",
+          "provenance": "published_report",
+          "estimates": {
+            "broadCampaign": null,
+            "directIsraelIran": null,
+            "limitedUsStrike": null
+          }
+        }
+      ],
+      "qualityNotes": [
+        "מימוש בפועל בתוך השבוע אינו תחזית עתידית. 100% התממשות עד הבדיקה למערכה רחבה ולעימות ישיר, אך אין לקודד זאת כהסתברות להתחלה לאחר הבדיקה. נתוני התחזית נשמרו כ-null כדי שלא יופיע שינוי מלאכותי. חלון היום התקצר לעומת יממה מלאה בבדיקה הקודמת.",
+        "השוואת התחזיות ההיסטוריות לאותו תאריך יעד לפי הפרש אמצעי הטווחים בנקודות אחוז; אין הפרש בר־השוואה ב־2.1.",
+        "חוזי פולימרקט נבדקו סביב 09:59 שעון ישראל; לא אומתה דגימת מחיר פעילה תואמת ולכן מערך התצפיות ריק. המחיר הקודם ל־2.1 היה 9.5 סנט לשבירת הפסקת אש ישראל–איראן ו־18 סנט לתקיפה אמריקאית כשירה, שניהם בצד No ובאמצעי מרווח. הצגת תוצאת הכרעה אינה דגימת אמצע מרווח."
+      ]
     }
   },
   "marketObservations": {
@@ -5251,7 +5337,8 @@
         "provenance": "market_snapshot",
         "contractUrl": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231/us-x-iran-effective-ceasefire-continues-through-january-2-2027-20261231"
       }
-    ]
+    ],
+    "2027-01-02": []
   },
   "noPublishedUpdateDates": [
     "2026-12-07",
